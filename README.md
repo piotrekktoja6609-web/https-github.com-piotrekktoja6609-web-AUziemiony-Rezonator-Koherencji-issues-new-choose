@@ -1,0 +1,1 @@
+# https-github.com-piotrekktoja6609-web-AUziemiony-Rezonator-Koherencji-issues-new-choose
